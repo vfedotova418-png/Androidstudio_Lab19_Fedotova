@@ -31,9 +31,13 @@
 ## Скриншоты
 
 ![Главный экран](app/img/home_screen.png)
+
 ![Экран деталей книги](app/img/details_screen.png)
+
 ![Экран пользователя](app/img/profile_screen.png)
+
 ![Экран настроек](app/img/settings_screen.png)
+
 ![Кастомная иконка](app/img/custom_icon.png)
 
 ## Структура проекта
